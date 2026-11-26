@@ -1013,6 +1013,11 @@ h3 {
   flex: 1 1 220px;
 }
 
+/* Reserve space until JS has rendered the grid, so the footer doesn't jump (CLS). */
+.card-grid[data-loading] {
+  min-height: 60vh;
+}
+
 .empty-state {
   padding: 40px 20px;
   text-align: center;

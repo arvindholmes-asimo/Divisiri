@@ -921,3 +921,60 @@ body.dv-site {
     flex-basis: 78vw;
   }
 }
+
+/* ---------- Shop CTA (links to the separate store) ---------- */
+.dv-site .header-shop,
+.dv-site .header-shop-mobile {
+  background: var(--dv-orange);
+  color: #1e2933;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 700;
+  padding: 8px 18px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.dv-site .main-nav a.header-shop-mobile {
+  color: #1e2933;
+  font-weight: 700;
+}
+
+.dv-site .header-shop:hover,
+.dv-site .main-nav a.header-shop-mobile:hover {
+  background: var(--dv-orange-hover);
+  color: #1e2933;
+  text-decoration: none;
+}
+
+.dv-site .header-shop-mobile {
+  display: none;
+}
+
+.dv-site .dv-btn--shop {
+  background: var(--dv-orange);
+  color: #1e2933;
+  font-weight: 700;
+}
+
+.dv-site .dv-btn--shop:hover {
+  background: var(--dv-orange-hover);
+  color: #1e2933;
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .dv-site .header-shop {
+    display: none;
+  }
+
+  .dv-site .main-nav .header-shop-mobile {
+    display: block;
+    margin-top: 16px;
+    text-align: center;
+  }
+
+  .dv-site .main-nav .header-cta-mobile {
+    text-align: center;
+  }
+}

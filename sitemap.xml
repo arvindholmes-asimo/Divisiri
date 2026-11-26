@@ -1,22 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- NOTE: Replace [CANONICAL_URL_PLACEHOLDER] with the real production domain before launch. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/index.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/about.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/solutions.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/institutional.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/institutional.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/products.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/private-label.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/quality-safety.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/journal.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/faq.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/careers.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/contact.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/privacy.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/terms.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/shipping.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/returns.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/disclaimer.html</loc></url>
-  <url><loc>[CANONICAL_URL_PLACEHOLDER]/accessibility.html</loc></url>
+  <url><loc>https://divisiri.com/index.html</loc></url>
+  <url><loc>https://divisiri.com/about.html</loc></url>
+  <url><loc>https://divisiri.com/solutions.html</loc></url>
+  <url><loc>https://divisiri.com/institutional.html</loc></url>
+  <url><loc>https://divisiri.com/products.html</loc></url>
+  <url><loc>https://divisiri.com/private-label.html</loc></url>
+  <url><loc>https://divisiri.com/quality-safety.html</loc></url>
+  <url><loc>https://divisiri.com/journal.html</loc></url>
+  <url><loc>https://divisiri.com/faq.html</loc></url>
+  <url><loc>https://divisiri.com/careers.html</loc></url>
+  <url><loc>https://divisiri.com/contact.html</loc></url>
+  <url><loc>https://divisiri.com/privacy.html</loc></url>
+  <url><loc>https://divisiri.com/terms.html</loc></url>
+  <url><loc>https://divisiri.com/shipping.html</loc></url>
+  <url><loc>https://divisiri.com/returns.html</loc></url>
+  <url><loc>https://divisiri.com/disclaimer.html</loc></url>
+  <url><loc>https://divisiri.com/accessibility.html</loc></url>
 </urlset>

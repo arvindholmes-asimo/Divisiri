@@ -1163,6 +1163,7 @@ body.dv-site {
 
 .dv-site .footer-brand img {
   height: 44px;
+  width: auto;
 }
 
 @media (max-width: 640px) {

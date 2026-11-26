@@ -1,5 +1,18 @@
 /* Divisiri — shared site behavior (vanilla JS, no external libraries) */
 
+/* Analytics: Cloudflare Web Analytics (cookieless, no consent banner needed).
+   Paste the site token from Cloudflare dashboard → Analytics & Logs → Web Analytics.
+   While empty, no analytics script is loaded and nothing is tracked. */
+var CF_ANALYTICS_TOKEN = "";
+(function () {
+  if (!CF_ANALYTICS_TOKEN) return;
+  var beacon = document.createElement("script");
+  beacon.defer = true;
+  beacon.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  beacon.setAttribute("data-cf-beacon", JSON.stringify({ token: CF_ANALYTICS_TOKEN }));
+  document.head.appendChild(beacon);
+})();
+
 document.addEventListener("DOMContentLoaded", function () {
   /* Dynamic footer year */
   var yearEl = document.getElementById("year");
@@ -144,15 +157,42 @@ document.addEventListener("DOMContentLoaded", function () {
         }
       }
 
+      /* Submission endpoint: set per form with data-endpoint="https://formspree.io/f/XXXX"
+         (or any service that accepts a JSON POST). Until one is set, be honest
+         with the visitor instead of showing a fake success message. */
+      var endpoint = form.getAttribute("data-endpoint");
+      if (!endpoint) {
+        statusEl.textContent =
+          "⚠ This form is not connected yet, so nothing was sent. Please contact us directly using the details on the Contact page.";
+        statusEl.className = "form-status-error";
+        return;
+      }
+
       statusEl.textContent = "Sending your information…";
       statusEl.className = "form-status-empty";
 
-      window.setTimeout(function () {
-        statusEl.textContent =
-          "✓ Thank you — your information has been received. This is a placeholder confirmation; no data has been sent anywhere, since this form is not yet connected to a live backend.";
-        statusEl.className = "form-status-success";
-        form.reset();
-      }, 600);
+      var payload = {};
+      new FormData(form).forEach(function (value, key) {
+        if (typeof value === "string") payload[key] = value;
+      });
+
+      fetch(endpoint, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(payload)
+      })
+        .then(function (response) {
+          if (!response.ok) throw new Error("Request failed: " + response.status);
+          statusEl.textContent =
+            "✓ Thank you — your message has been sent. We will get back to you soon.";
+          statusEl.className = "form-status-success";
+          form.reset();
+        })
+        .catch(function () {
+          statusEl.textContent =
+            "⚠ Sorry, we couldn't send your message. Please try again or contact us directly.";
+          statusEl.className = "form-status-error";
+        });
     });
   });
 
@@ -202,6 +242,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var emptyState = document.getElementById("product-empty-state");
     if (!grid) return;
 
+    grid.removeAttribute("data-loading");
     grid.innerHTML = "";
 
     if (!products.length) {
@@ -280,6 +321,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var emptyState = document.getElementById("journal-empty-state");
     if (!grid) return;
 
+    grid.removeAttribute("data-loading");
     grid.innerHTML = "";
 
     if (!articles.length) {
