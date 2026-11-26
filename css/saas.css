@@ -173,6 +173,11 @@ body.dv-site {
   background: #1f2a3d;
 }
 
+.dv-site .main-nav a.header-cta-mobile:hover {
+  background: #1f2a3d;
+  color: #fff;
+}
+
 /* ---------- Hero ---------- */
 .dv-hero--saas {
   position: relative;
@@ -367,6 +372,7 @@ body.dv-site {
 }
 
 .dv-hero--saas .dv-hero__stats {
+  grid-template-columns: repeat(2, 1fr);
   gap: 12px;
 }
 
@@ -942,7 +948,7 @@ body.dv-site {
 
 .dv-site .header-shop:hover,
 .dv-site .main-nav a.header-shop-mobile:hover {
-  background: var(--dv-orange-hover);
+  background: #f7941d;
   color: #1e2933;
   text-decoration: none;
 }
@@ -958,7 +964,7 @@ body.dv-site {
 }
 
 .dv-site .dv-btn--shop:hover {
-  background: var(--dv-orange-hover);
+  background: #f7941d;
   color: #1e2933;
   text-decoration: none;
 }

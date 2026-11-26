@@ -536,10 +536,6 @@ body.dv-site {
 .dv-product p {
   color: var(--dv-muted);
   font-size: 15px;
-  display: -webkit-box;
-  -webkit-line-clamp: 3;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
 }
 
 .dv-product .dv-link {
@@ -992,6 +988,10 @@ body.dv-site {
   color: var(--dv-text);
   font-size: 17px;
   line-height: 1.7;
+}
+
+.dv-site .dv-solution--dark p {
+  color: #dce9fa;
 }
 
 .dv-site .section-intro,

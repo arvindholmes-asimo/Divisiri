@@ -812,7 +812,7 @@ h3 {
   gap: 12px;
 }
 
-.inline-form input[type="email"] {
+.inline-form > input[type="email"] {
   flex: 1 1 240px;
 }
 
