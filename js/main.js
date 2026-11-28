@@ -253,8 +253,12 @@ document.addEventListener("DOMContentLoaded", function () {
 
     products.forEach(function (product) {
       var card = document.createElement("div");
-      card.className = "card reveal is-visible";
+      card.className = "card product-card reveal is-visible";
       card.innerHTML =
+        '<div class="dv-card-media">' +
+        '<img src="assets/images/product-' + escapeHtml(product.id) + '.webp" width="900" height="675" loading="lazy" alt="product-' + escapeHtml(product.id) + '">' +
+        '<span class="dv-media-note">Illustrative image</span>' +
+        "</div>" +
         '<span class="placeholder-badge">Placeholder product — replace with verified Divisiri information.</span>' +
         "<h3>" + escapeHtml(product.name) + "</h3>" +
         '<p class="status-pill">' + escapeHtml(product.category) + "</p>" +

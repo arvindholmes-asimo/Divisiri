@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-11-27T09:45:45.330Z",
+        "reason": "PRODUCT.md brand commitment: keep the current visual style, including Inter"
+      },
+      {
+        "rule": "dark-glow",
+        "value": "*",
+        "files": [
+          "products.html"
+        ],
+        "createdAt": "2026-11-27T09:45:52.414Z",
+        "reason": "False positive here: .dv-site .site-header sets box-shadow none (computed value checked) and the page is light"
+      }
+    ]
+  }
+}
