@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Products | Divisiri</title>
 <meta name="description" content="Browse Divisiri's own-brand products: Medical Nutrition and Ayur / Nutri Cosmetics." />
-<link rel="canonical" href="[CANONICAL_URL_PLACEHOLDER]/products.html" />
+<link rel="canonical" href="https://divisiri.com/products.html" />
 <meta property="og:title" content="Products | Divisiri" />
 <meta property="og:description" content="Browse Divisiri's own-brand products: Medical Nutrition and Ayur / Nutri Cosmetics." />
 <meta property="og:type" content="website" />
 <meta property="og:image" content="/assets/brand/divisiri-logo.webp" />
-<meta property="og:url" content="[CANONICAL_URL_PLACEHOLDER]/products.html" />
+<meta property="og:url" content="https://divisiri.com/products.html" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Products | Divisiri" />
 <meta name="twitter:description" content="Browse Divisiri's own-brand products: Medical Nutrition and Ayur / Nutri Cosmetics." />
@@ -25,13 +25,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 </head>
-<body class="dv-site">
+<body class="dv-site page-products">
 <a class="skip-link" href="#main">Skip to main content</a>
 
 <header class="site-header">
   <div class="header-inner">
     <a class="brand-logo-link" href="index.html">
-      <img src="assets/brand/Divisiri-logo.png" width="180" height="80" alt="Divisiri logo — Holistic Care. Healthier Life." />
+      <img src="assets/brand/Divisiri-logo-720.png" width="180" height="80" alt="Divisiri logo — Holistic Care. Healthier Life." />
     </a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu">
       <span></span>
@@ -57,6 +57,7 @@
       <div class="callout">
         <p>All products shown on this page are placeholders. Names, categories, and descriptions are illustrative only — no ingredients, dosages, prices, or ratings shown here are real.</p>
       </div>
+      <h2 class="visually-hidden">Product catalogue</h2>
       <div class="filter-bar">
         <label class="visually-hidden" for="product-search">Search products</label>
         <input type="search" id="product-search" placeholder="Search products…" />
@@ -65,8 +66,8 @@
           <option value="all">All categories</option>
         </select>
       </div>
-      <div class="card-grid" id="product-grid"></div>
-      <div class="empty-state" id="product-empty-state">No products match your search. Try a different term or category.</div>
+      <div class="card-grid" id="product-grid" data-loading></div>
+      <div class="empty-state" id="product-empty-state" role="status">No products match your search. Try a different term or category.</div>
     </div>
   </section>
 </main>
@@ -75,7 +76,7 @@
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand">
-        <img src="assets/brand/Divisiri-logo.png" width="120" height="53" alt="Divisiri logo — Holistic Care. Healthier Life." />
+        <img src="assets/brand/Divisiri-logo-720.png" width="120" height="53" alt="Divisiri logo — Holistic Care. Healthier Life." />
         <p>Holistic care. Healthier life. Applying a comprehensive and holistic approach to human well-being through the science of wellness.</p>
         <div class="footer-social">
           <!-- placeholder: replace with official social links -->
@@ -91,7 +92,7 @@
     </div>
     <div class="footer-bottom">
       <span>© <span id="year"></span> Divisiri. All rights reserved.</span>
-      <span>[Divisiri legal entity name] · [Insert verified Divisiri address]</span>
+      <span>Divisiri Healthcare Pvt Ltd. · 406 B, 4th Floor, NVR Mercado, Kompally, Medchal Dist., Hyderabad - 500100</span>
     </div>
   </div>
 </footer>

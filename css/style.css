@@ -812,7 +812,7 @@ h3 {
   gap: 12px;
 }
 
-.inline-form input[type="email"] {
+.inline-form > input[type="email"] {
   flex: 1 1 240px;
 }
 
@@ -1011,6 +1011,11 @@ h3 {
 
 .filter-bar input[type="search"] {
   flex: 1 1 220px;
+}
+
+/* Reserve space until JS has rendered the grid, so the footer doesn't jump (CLS). */
+.card-grid[data-loading] {
+  min-height: 60vh;
 }
 
 .empty-state {

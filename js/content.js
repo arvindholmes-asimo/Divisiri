@@ -7,12 +7,12 @@
 
 /* Primary navigation, shared by every page */
 const DIVISIRI_NAV_LINKS = [
-  { label: "About Us", href: "about.html" },
   { label: "Solutions", href: "solutions.html" },
   { label: "Products", href: "products.html" },
   { label: "Institutional Sales", href: "institutional.html" },
   { label: "Private Label", href: "private-label.html" },
   { label: "Journal", href: "journal.html" },
+  { label: "About Us", href: "about.html" },
   { label: "Contact", href: "contact.html" },
 ];
 
