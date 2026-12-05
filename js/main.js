@@ -225,7 +225,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
       var filtered = DIVISIRI_PRODUCTS.filter(function (product) {
         var matchesCategory = category === "all" || product.category === category;
-        var haystack = (product.name + " " + product.overview).toLowerCase();
+        var haystack = (product.name + " " + product.tagline + " " + product.composition + " " + product.indication).toLowerCase();
         var matchesTerm = term === "" || haystack.indexOf(term) !== -1;
         return matchesCategory && matchesTerm;
       });
@@ -251,47 +251,36 @@ document.addEventListener("DOMContentLoaded", function () {
     }
     if (emptyState) emptyState.style.display = "none";
 
-    products.forEach(function (product) {
-      var card = document.createElement("div");
-      card.className = "card product-card reveal is-visible";
-      card.innerHTML =
-        '<div class="dv-card-media">' +
-        '<img src="assets/images/product-' + escapeHtml(product.id) + '.webp" width="900" height="675" loading="lazy" alt="product-' + escapeHtml(product.id) + '">' +
-        '<span class="dv-media-note">Illustrative image</span>' +
-        "</div>" +
-        '<span class="placeholder-badge">Placeholder product — replace with verified Divisiri information.</span>' +
-        "<h3>" + escapeHtml(product.name) + "</h3>" +
-        '<p class="status-pill">' + escapeHtml(product.category) + "</p>" +
-        "<p>" + escapeHtml(product.overview) + "</p>" +
-        "<details class=\"product-detail\">" +
-        "<summary>View product details</summary>" +
-        '<span class="placeholder-badge">Placeholder product — replace with verified Divisiri information.</span>' +
-        "<dl>" +
-        detailField("Intended use", product.intendedUse) +
-        detailField("Key features", product.keyFeatures ? product.keyFeatures.join(" ") : DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("Ingredients", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("Nutrition information", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("Directions for use", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("Storage", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("Warnings & precautions", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("Allergen information", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("Certifications", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        detailField("FAQs", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER) +
-        "</dl>" +
-        '<a class="btn btn-primary" href="contact.html?type=product#enquiry">Enquire</a>' +
-        "</details>";
-      grid.appendChild(card);
-    });
-  }
+    DIVISIRI_PRODUCT_CATEGORY_META.forEach(function (cat, index) {
+      var items = products.filter(function (p) { return p.category === cat.name; });
+      if (!items.length) return;
 
-  function detailField(label, value) {
-    return (
-      '<div class="detail-field"><dt>' +
-      escapeHtml(label) +
-      "</dt><dd>" +
-      escapeHtml(value) +
-      "</dd></div>"
-    );
+      var section = document.createElement("section");
+      section.className = "product-category";
+      section.style.setProperty("--cat", cat.color);
+      var num = ("0" + (index + 1)).slice(-2);
+      section.innerHTML =
+        '<h2 class="product-category__title"><span class="product-category__num">' + num + "</span>" +
+        escapeHtml(cat.name) + '<span class="product-category__count">' + items.length +
+        (items.length === 1 ? " product" : " products") + "</span></h2>" +
+        '<div class="product-category__grid"></div>';
+      var inner = section.querySelector(".product-category__grid");
+
+      items.forEach(function (product) {
+        var card = document.createElement("article");
+        card.className = "card product-card";
+        card.innerHTML =
+          '<div class="dv-card-media">' +
+          '<img src="assets/images/products-uniform/' + escapeHtml(product.id) + '.webp" width="720" height="720" loading="lazy" alt="' + escapeHtml(product.name) + ' pack">' +
+          "</div>" +
+          "<h3>" + escapeHtml(product.name) + "</h3>" +
+          '<p class="product-card__tagline">' + escapeHtml(product.tagline) + "</p>" +
+          '<p class="product-card__pack">' + escapeHtml(product.pack) + "</p>" +
+          '<a class="btn btn-primary product-card__shop" href="https://shop.divisiri.com" rel="noopener">Shop now <span aria-hidden="true">→</span></a>';
+        inner.appendChild(card);
+      });
+      grid.appendChild(section);
+    });
   }
 
   function escapeHtml(str) {

@@ -7,12 +7,11 @@
 
 /* Primary navigation, shared by every page */
 const DIVISIRI_NAV_LINKS = [
-  { label: "Solutions", href: "solutions.html" },
+  { label: "About Us", href: "about.html" },
   { label: "Products", href: "products.html" },
   { label: "Institutional Sales", href: "institutional.html" },
   { label: "Private Label", href: "private-label.html" },
-  { label: "Journal", href: "journal.html" },
-  { label: "About Us", href: "about.html" },
+  { label: "Media & Publication", href: "journal.html" },
   { label: "Contact", href: "contact.html" },
 ];
 
@@ -55,13 +54,12 @@ const DIVISIRI_FOOTER_GROUPS = [
     links: [
       { label: "About Us", href: "about.html" },
       { label: "Careers", href: "careers.html" },
-      { label: "Journal", href: "journal.html" },
+      { label: "Media & Publication", href: "journal.html" },
     ],
   },
   {
     heading: "Solutions",
     links: [
-      { label: "Solutions", href: "solutions.html" },
       { label: "Products", href: "products.html" },
       { label: "Institutional Sales", href: "institutional.html" },
       { label: "Private Label", href: "private-label.html" },
@@ -249,91 +247,229 @@ const DIVISIRI_JOURNAL_CATEGORIES = [
   "Industry Insights",
 ];
 
-/* Shared placeholder detail fields applied to every product card */
-const DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER =
-  "To be confirmed — placeholder pending verified product data.";
+/* Product categories (name + accent colour), in display order */
+const DIVISIRI_PRODUCT_CATEGORY_META = [
+  {
+    "name": "Detox & Gut Health",
+    "color": "#2f6b4a"
+  },
+  {
+    "name": "VMS & Immunity",
+    "color": "#2f5bb7"
+  },
+  {
+    "name": "Energy & Vitality",
+    "color": "#cf7a2b"
+  },
+  {
+    "name": "Stress, Anxiety & Sleep",
+    "color": "#592e86"
+  },
+  {
+    "name": "Bone & Joint Health",
+    "color": "#b08a2e"
+  },
+  {
+    "name": "ERAS",
+    "color": "#a03563"
+  },
+  {
+    "name": "Fat Burner",
+    "color": "#d95f3b"
+  }
+];
+const DIVISIRI_PRODUCT_CATEGORIES = DIVISIRI_PRODUCT_CATEGORY_META.map(function (c) { return c.name; });
 
-/* Product catalogue, rendered on products.html */
+/* Product catalogue, rendered on products.html. Images: assets/images/products/<id>.webp */
 const DIVISIRI_PRODUCTS = [
   {
-    id: "disease-oriented-nutrition",
-    name: "Disease-Oriented Nutrition",
-    category: "Medical Nutrition",
-    overview:
-      "Nutrition products for people managing specific conditions such as cancer and diabetes. Intended for use under the guidance of a qualified healthcare professional.",
-    intendedUse: "Disease-oriented nutritional support, under medical supervision.",
-    keyFeatures: [
-      "FSMP / FSDU formats where applicable",
-      "Supplied to patients and to institutions",
-    ],
+    "id": "charcoal-pro",
+    "name": "CharcoalPro",
+    "tagline": "Natural Gut Detox",
+    "pack": "30 Capsules",
+    "composition": "Activated Charcoal (coconut shell) 500 mg + Bacillus coagulans 2 billion CFU",
+    "indication": "Indigestion, bloating & flatulence; gut detox",
+    "category": "Detox & Gut Health"
   },
   {
-    id: "joint-health",
-    name: "Joint Health",
-    category: "Medical Nutrition",
-    overview: "Lifestyle nutrition to support joint health as part of an everyday routine.",
-    intendedUse: "General lifestyle nutritional support.",
-    keyFeatures: [DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "green-good",
+    "name": "GreenGood",
+    "tagline": "Plant Powered Wellness",
+    "pack": "1 g × 30 Serves",
+    "composition": "Sodium Copper Chlorophyllin 50 mg + Guarana Seed Extract 50 mg per serve",
+    "indication": "Oxidative stress, low haemoglobin & fatigue",
+    "category": "Detox & Gut Health"
   },
   {
-    id: "weight-management",
-    name: "Weight Management",
-    category: "Medical Nutrition",
-    overview: "Lifestyle nutrition designed to support healthy weight management alongside diet and activity.",
-    intendedUse: "General lifestyle nutritional support.",
-    keyFeatures: [DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "herbosome",
+    "name": "Herbosome",
+    "tagline": "Liposomal Curcumin",
+    "pack": "30 Veg Capsules",
+    "composition": "Liposomal Curcumin 500 mg (22% curcuminoids, HERBOSOME technology) + Piperine 5 mg",
+    "indication": "Pain & inflammation, peptic ulcers, IBS / IBD",
+    "category": "Detox & Gut Health"
   },
   {
-    id: "stress-anxiety",
-    name: "Stress & Anxiety",
-    category: "Medical Nutrition",
-    overview: "Lifestyle nutrition to support everyday stress and anxiety management.",
-    intendedUse: "General lifestyle nutritional support.",
-    keyFeatures: [DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "herbagut",
+    "name": "HerbaGut",
+    "tagline": "Natural Gut Health Formula",
+    "pack": "30 Veg Capsules",
+    "composition": "HERBAGUT® Blend 400 mg + Bacillus coagulans 2 billion CFU",
+    "indication": "IBS, abdominal bloating and gut dysbiosis",
+    "category": "Detox & Gut Health"
   },
   {
-    id: "sleep-support",
-    name: "Sleep",
-    category: "Medical Nutrition",
-    overview: "Lifestyle nutrition to support restful sleep as part of a healthy routine.",
-    intendedUse: "General lifestyle nutritional support.",
-    keyFeatures: [DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "vita-dk7",
+    "name": "VitaDK7",
+    "tagline": "D3-600 IU + K2-7 55 mcg",
+    "pack": "30 Veg Capsules",
+    "composition": "Vitamin D3 600 IU + Vitamin K2-7 55 mcg (100% RDA)",
+    "indication": "Osteoporosis risk, bone & nerve health",
+    "category": "VMS & Immunity"
   },
   {
-    id: "hair-care",
-    name: "Hair Care",
-    category: "Ayur / Nutri Cosmetics",
-    overview: "Cosmetic formulations for hair, made with natural ingredients.",
-    intendedUse: "Daily hair care.",
-    keyFeatures: ["natural ingredients", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "momvit",
+    "name": "MomVit",
+    "tagline": "UNIMMAP MMS Formula (WHO Rec)",
+    "pack": "30 Tablets",
+    "composition": "UNIMMAP MMS: 15 micronutrients incl. Iron 30 mg, Folic Acid 680 mcg & Iodine 150 mcg",
+    "indication": "Pregnancy anaemia, fetal growth & maternal fatigue",
+    "category": "VMS & Immunity"
   },
   {
-    id: "skin-care",
-    name: "Skin Care",
-    category: "Ayur / Nutri Cosmetics",
-    overview: "Cosmetic formulations for skin, made with natural ingredients.",
-    intendedUse: "Daily skin care.",
-    keyFeatures: ["natural ingredients", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "dailyvit",
+    "name": "DailyVit",
+    "tagline": "Daily Dose of Wellness",
+    "pack": "30 Veg Capsules",
+    "composition": "24 vitamins & minerals + Curcumin, Ginkgo, Green Tea & Citrus Bioflavonoids",
+    "indication": "Daily nutrient gaps, low energy & general wellness",
+    "category": "VMS & Immunity"
   },
   {
-    id: "nail-care",
-    name: "Nail Care",
-    category: "Ayur / Nutri Cosmetics",
-    overview: "Cosmetic formulations for nails, made with natural ingredients.",
-    intendedUse: "Daily nail care.",
-    keyFeatures: ["natural ingredients", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "primmune-pro",
+    "name": "Primmune Pro",
+    "tagline": "Innate Immunity Booster",
+    "pack": "60 Veg Capsules",
+    "composition": "Shiitake extract (AHCC) 500 mg + Vitamins D3, C, E, B6, Zinc & Beta-carotene",
+    "indication": "Immune compromised, recurrent infections & seasonal flu",
+    "category": "VMS & Immunity"
   },
   {
-    id: "edible-cosmetics",
-    name: "Edible Cosmetics",
-    category: "Ayur / Nutri Cosmetics",
-    overview: "Edible cosmetic products that bring beauty care from the inside out, made with natural ingredients.",
-    intendedUse: "Consumed as directed on the product label.",
-    keyFeatures: ["Edible format", "natural ingredients", DIVISIRI_PRODUCT_DETAIL_PLACEHOLDER],
+    "id": "cordyvital",
+    "name": "CordyVital",
+    "tagline": "Goodness of Cordyceps",
+    "pack": "30 Capsules",
+    "composition": "Cordyceps sinensis extract 500 mg (0.2% Adenosine, 1% Cordycepin by HPLC)",
+    "indication": "Fatigue, low vitality, inflammation & oxidative stress",
+    "category": "Energy & Vitality"
   },
+  {
+    "id": "menmaxx",
+    "name": "MenMaxx",
+    "tagline": "Energy Booster",
+    "pack": "30 Capsules",
+    "composition": "Ashwagandha, Arjuna, Bellirica",
+    "indication": "Stress and anxiety induced erectile dysfunction, endurance",
+    "category": "Energy & Vitality"
+  },
+  {
+    "id": "power-fresh-plus",
+    "name": "PowerFresh+",
+    "tagline": "Instant Energy Drink",
+    "pack": "150 g Powder",
+    "composition": "Natural Caffeine 50 mg, Green Tea 50 mg, Taurine 75 mg, Vit C, B-vitamins & electrolytes per 5 g",
+    "indication": "Fatigue, low energy & endurance",
+    "category": "Energy & Vitality"
+  },
+  {
+    "id": "stressnil",
+    "name": "Stress-Nil",
+    "tagline": "Unwind Naturally",
+    "pack": "30 Veg Capsules",
+    "composition": "Bioactive Milk Peptides, Saffron, Ginkgo & Natural Caffeine + Magnesium, B6, B12",
+    "indication": "Day-to-day stress, low mood & cognitive fatigue",
+    "category": "Stress, Anxiety & Sleep"
+  },
+  {
+    "id": "sadnil",
+    "name": "SAD-Nil",
+    "tagline": "Peace of Mind, Naturally",
+    "pack": "30 Veg Capsules",
+    "composition": "Ashwagandha, Brahmi, Shankhapushpi & Amla extracts + D3, B6, B9, B12, Zinc, Mg",
+    "indication": "Stress, anxiety, low mood & poor focus",
+    "category": "Stress, Anxiety & Sleep"
+  },
+  {
+    "id": "sleep-support",
+    "name": "Sleep Support",
+    "tagline": "Reclaim your Calm",
+    "pack": "30 Veg Capsules",
+    "composition": "Bioactive Milk Peptides 100 mg, L-Tryptophan, Glycine, L-Theanine, Ginkgo + Mg, B6, B12",
+    "indication": "Insomnia & poor sleep quality (non habit-forming)",
+    "category": "Stress, Anxiety & Sleep"
+  },
+  {
+    "id": "bonfortis-k2",
+    "name": "Bonfortis-K2",
+    "tagline": "Calcium + Vitamin D3 + K2-7",
+    "pack": "30 Tablets",
+    "composition": "Calcium 300 mg (3 sources) + Vitamin D3 300 IU + K2-7 27.5 mcg + Mg, Zinc, B12",
+    "indication": "Osteopenia, calcium deficiency & risk of osteoporosis",
+    "category": "Bone & Joint Health"
+  },
+  {
+    "id": "orthoflex-pro",
+    "name": "Orthoflex Pro",
+    "tagline": "Advanced Stem Cell Support",
+    "pack": "750 g Powder",
+    "composition": "StemCell Regeneration Blend 3500 mg (Glucosamine, Quercetin, Turmeric) + Vit C & D3",
+    "indication": "Joint inflammation, stiffness & poor flexibility",
+    "category": "Bone & Joint Health"
+  },
+  {
+    "id": "optimeal-pro",
+    "name": "Optimeal Pro",
+    "tagline": "Semi Elemental Diet (SED)",
+    "pack": "500 g Powder",
+    "composition": "Hydrolysed whey protein 30 g/serve + Glutamine, BCAA, MCT, Probiotic & Enzymes",
+    "indication": "Malabsorption, post-surgery recovery & enteral feeding",
+    "category": "ERAS"
+  },
+  {
+    "id": "optimeal-maxx",
+    "name": "Optimeal Max",
+    "tagline": "Hypermetabolic Diet (HMD)",
+    "pack": "500 g Powder",
+    "composition": "Whey + casein protein 11.6 g/serve, BCAA, Glutamine, MCT, FOS + 30 micronutrients",
+    "indication": "Chronic illness, hypermetabolic states & weakness",
+    "category": "ERAS"
+  },
+  {
+    "id": "healogen",
+    "name": "Healogen",
+    "tagline": "Enhanced Wound Healing",
+    "pack": "200 g Powder",
+    "composition": "Whey, Glutamine & Collagen peptides, BCAA, CoQ10, Vit A, C, E + Probiotic 10 billion CFU",
+    "indication": "Post-surgical wounds, tissue repair & recovery",
+    "category": "ERAS"
+  },
+  {
+    "id": "shredd-360",
+    "name": "Shredd-360",
+    "tagline": "Thermogenic Fat Burner",
+    "pack": "300 g Powder",
+    "composition": "Herbal thermogenic blend: Fenugreek, Curry Leaf, Tulsi, Cinnamon, Black Pepper & Turmeric",
+    "indication": "Slow metabolism & weight management",
+    "category": "Fat Burner"
+  },
+  {
+    "id": "omegasea",
+    "name": "OmegaSea",
+    "tagline": "Sea Buckthorn Oil Capsules",
+    "pack": "30 Liquid-filled Capsules",
+    "composition": "Sea Buckthorn Oil 500 mg: natural source of Omega 3, 6, 7 & 9",
+    "indication": "Cardiovascular health & dyslipidemia, dry, rough skin",
+    "category": "Fat Burner"
+  }
 ];
 
-const DIVISIRI_PRODUCT_CATEGORIES = [
-  "Medical Nutrition",
-  "Ayur / Nutri Cosmetics",
-];

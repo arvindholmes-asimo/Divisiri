@@ -1,0 +1,13 @@
+# Exclude everything, then allow only what the site needs.
+*
+!*.html
+!robots.txt
+!sitemap.xml
+!assets
+!css
+!js
+!docker/nginx.conf
+
+# Old copy of the site, not for publishing.
+Divisiri Website.html
+**/.DS_Store

@@ -41,7 +41,7 @@ One partner, three routes: DIVISIRI's own brands, private label, and institution
 - Name: DIVISIRI (DiviSiri in the logo).
 - Keep the headline "Holistic care. Healthier life." and the logo.
 - Keep the current visual style: light, blue and orange accents, Inter.
-- Keep the product strip and the journal area with its newsletter signup.
+- Keep the product strip and the Media & Publication area (journal.html) with its newsletter signup.
 
 ## Evidence on Hand
 

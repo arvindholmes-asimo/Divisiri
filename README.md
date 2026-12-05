@@ -9,14 +9,13 @@ backend, no frameworks.
 ```
 /index.html                    Home
 /about.html                    About Us
-/solutions.html                Solutions overview
 /research-development.html     R&D
 /products.html                 Product catalogue (placeholder data)
 /concept-to-consumer.html      Concept-to-consumer journey
 /private-label.html            Private label + enquiry form
 /co-branding.html              Co-branding
 /quality-safety.html           Quality & safety
-/journal.html                  Journal article previews (draft)
+/journal.html                  Media & Publication article previews (draft)
 /faq.html                      FAQ accordion
 /careers.html                  Careers
 /contact.html                  Contact form
