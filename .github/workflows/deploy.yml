@@ -1,0 +1,59 @@
+name: Deploy to VPS
+
+# Pushes to main sync the static site to /var/www/divisiri on the Hostinger VPS (rsync over SSH).
+# Required repo secrets (Settings > Secrets and variables > Actions):
+#   VPS_HOST     VPS IP address or hostname
+#   VPS_USER     SSH user on the VPS
+#   VPS_SSH_KEY  private key that can log in as VPS_USER (dedicated deploy key)
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  SITE_DIR: /var/www/divisiri
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up SSH
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$VPS_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "$VPS_HOST" >> ~/.ssh/known_hosts
+
+      - name: Sync site to the VPS
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+        run: |
+          rsync -az --delete \
+            --exclude='.git/' --exclude='.github/' --exclude='.impeccable/' \
+            --exclude='.DS_Store' --exclude='docker/' --exclude='Presentation/' \
+            --exclude='Divisiri Website.html' \
+            --exclude='AGENTS.md' --exclude='CLAUDE.md' --exclude='PRODUCT.md' \
+            --exclude='README.md' --exclude='package.json' --exclude='node_modules/' \
+            -e "ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes" \
+            ./ "$VPS_USER@$VPS_HOST:$SITE_DIR/"
+
+      - name: Check the site responds
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+        run: |
+          curl --fail --silent --show-error --retry 3 --max-time 20 \
+            -H "Host: divisiri.com" -o /dev/null "http://$VPS_HOST/"
