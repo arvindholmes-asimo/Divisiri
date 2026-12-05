@@ -1073,7 +1073,6 @@ body.dv-site {
 .dv-site .callout {
   background: var(--dv-white);
   border: 1px solid var(--dv-line);
-  border-left: 4px solid var(--dv-primary);
   border-radius: var(--dv-radius-sm);
   padding: 22px 26px;
   color: var(--dv-text);
@@ -1081,7 +1080,6 @@ body.dv-site {
 
 .dv-site .callout.legal {
   background: var(--dv-soft);
-  border-left-color: var(--dv-primary);
 }
 
 .dv-site .accordion-item {
