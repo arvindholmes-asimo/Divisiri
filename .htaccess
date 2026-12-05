@@ -1,0 +1,7 @@
+# Keep repository-only files from being served on the public website.
+<FilesMatch "(?i)(\.md|^package(-lock)?\.json|^\.DS_Store|^\.gitignore|^Divisiri\s(Website\.html|logo\.png))$">
+  Require all denied
+</FilesMatch>
+
+# Working files, old site copy and Git metadata.
+RedirectMatch 404 (?i)^/(DiviSiri|\.git|\.impeccable)(/|$)
