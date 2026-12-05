@@ -1,0 +1,5 @@
+{
+  "name": "divisiri-deck-redesign",
+  "private": true,
+  "dependencies": { "pptxgenjs": "^3.12.0", "image-size": "^1.1.1" }
+}
