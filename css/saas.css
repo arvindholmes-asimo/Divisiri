@@ -920,14 +920,12 @@ body.dv-site {
 }
 
 /* ---------- Header logo ---------- */
-/* The logo file is 720x319, but the artwork fills only the top 170px.
-   Crop to it so the logo shows larger and sits level with the menu. */
+/* Logo file is tightly cropped (2151x509), so no cropping is needed. */
 .dv-site .brand-logo-link img {
-  height: 56px;
+  height: 48px;
   width: auto;
-  aspect-ratio: 720 / 175;
-  object-fit: cover;
-  object-position: top;
+  aspect-ratio: 2151 / 509;
+  object-fit: contain;
 }
 
 @media (max-width: 1100px) {
@@ -1052,14 +1050,13 @@ body.dv-site {
   margin-bottom: 12px;
 }
 
-/* Same crop as the header: the lower part of the logo file is blank */
+/* Footer logo: same tightly cropped artwork as the header */
 .dv-site .footer-brand img,
 .dv-site .dv-footer__brand img {
-  height: 40px;
+  height: 36px;
   width: auto;
-  aspect-ratio: 720 / 175;
-  object-fit: cover;
-  object-position: top;
+  aspect-ratio: 2151 / 509;
+  object-fit: contain;
 }
 
 /* Homepage newsletter sits under a centred heading */
