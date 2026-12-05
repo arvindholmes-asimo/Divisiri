@@ -1477,3 +1477,43 @@ body.dv-site {
     text-align: center;
   }
 }
+
+/* Keep the desktop menu on one line beside both header buttons. */
+@media (min-width: 901px) {
+  .dv-site .header-inner {
+    max-width: 1320px;
+    gap: 12px;
+  }
+
+  .dv-site .main-nav ul {
+    flex-wrap: nowrap;
+    gap: 14px;
+  }
+
+  .dv-site .main-nav a,
+  .dv-site .header-shop,
+  .dv-site .header-cta {
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 901px) and (max-width: 1279px) {
+  .dv-site .brand-logo-link img {
+    height: 36px;
+  }
+
+  .dv-site .main-nav ul {
+    gap: 12px;
+  }
+
+  .dv-site .main-nav a {
+    font-size: 13px;
+  }
+}
+
+/* No room for both buttons here; Contact stays in the menu. */
+@media (min-width: 901px) and (max-width: 1060px) {
+  .dv-site .header-cta {
+    display: none;
+  }
+}
