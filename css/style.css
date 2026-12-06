@@ -1361,3 +1361,8 @@ main section > .container > h2::before {
   .feature-card { transition: none; }
   .feature-card:hover { transform: none; }
 }
+
+.footer-social a img,
+.dv-footer__social a img { width: 20px; height: 20px; object-fit: contain; display: block; }
+.dv-footer__social { display: flex; gap: 12px; margin: 16px 0 0; }
+.dv-footer__social a { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(128,128,128,.35); display: inline-flex; align-items: center; justify-content: center; }
