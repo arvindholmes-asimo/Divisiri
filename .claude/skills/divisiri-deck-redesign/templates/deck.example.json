@@ -1,0 +1,248 @@
+{
+ "product": "Healogen",
+ "tagline": "Enhanced Wound Healing",
+ "brandColor": "C8383F",
+ "jar": "jar.png",
+ "slides": [
+  {
+   "type": "cover"
+  },
+  {
+   "type": "quote",
+   "image": "media/image2_crop.png",
+   "text": "He who has the in-depth knowledge on the ingredients of his kitchen lives with vibrant health without the help of a qualified medical professional.",
+   "author": "Acharya Vagbhat, 2600 BC"
+  },
+  {
+   "type": "image_points",
+   "title": "Surgical wound healing",
+   "subtitle": "Tissue regeneration, delayed healing and diabetic impairment",
+   "image": "media/image5.png",
+   "points": [
+    "Four phases: hemostasis, inflammation, proliferation, remodeling",
+    "Delayed healing: infection, ischemia, mechanical stress, malnutrition, smoking, steroids",
+    "Diabetic healing is impaired by hyperglycemia, microvascular disease, neuropathy and immune dysfunction",
+    "Closure may be primary, secondary or tertiary"
+   ]
+  },
+  {
+   "type": "image_points",
+   "title": "Synergistic action of supplements",
+   "subtitle": "Supporting each healing phase and counteracting diabetic impairment",
+   "image": "media/image6.png",
+   "points": [
+    "Antioxidants (Vit C, E, beta-carotene, CoQ10) neutralise excess ROS",
+    "Glutamine and BCAAs fuel fibroblast proliferation",
+    "Vitamin C and collagen peptides support strong Type I collagen",
+    "Probiotics aid absorption and the macrophage M1 to M2 shift"
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "Ingredient roles in wound healing",
+   "subtitle": "What each component does in tissue repair",
+   "cards": [
+    {
+     "title": "Vitamin A & Beta Carotene",
+     "value": "600 mcg / 4800 mcg",
+     "text": "Keratinocyte migration, macrophage function, reversing steroid effects"
+    },
+    {
+     "title": "Vitamin E",
+     "value": "10 mg",
+     "text": "Antioxidant; protects cell membranes from lipid peroxidation"
+    },
+    {
+     "title": "Vitamin C",
+     "value": "40 mg",
+     "text": "Collagen synthesis cofactor (hydroxylation); antioxidant"
+    },
+    {
+     "title": "Collagen Peptides",
+     "value": "500 mg",
+     "text": "Direct building blocks: glycine, proline, hydroxyproline"
+    },
+    {
+     "title": "L-Glutamine & Glutamine Peptides",
+     "value": "1000 mg each",
+     "text": "Fuel for immune cells and fibroblasts; precursor for glutathione"
+    },
+    {
+     "title": "BCAA",
+     "value": "1000 mg",
+     "text": "Stimulates mTOR, offsets catabolic state, protein building blocks"
+    },
+    {
+     "title": "Coenzyme Q10",
+     "value": "10 mg",
+     "text": "Bioenergetics: ATP production and cellular energy"
+    },
+    {
+     "title": "Probiotic Blend",
+     "value": "10 Billion CFU",
+     "text": "Gut-skin axis, immune modulation, nutrient absorption"
+    }
+   ]
+  },
+  {
+   "type": "usp",
+   "title": "Why Healogen",
+   "points": [
+    "Enhances tissue regeneration",
+    "Enriched with super anti-oxidants",
+    "Specialised probiotic blend for faster recovery"
+   ]
+  },
+  {
+   "type": "table",
+   "title": "Product composition",
+   "subtitle": "Approximate composition per 20 g serving",
+   "columns": [
+    "Component",
+    "Per serving (20 g)",
+    "% RDA*"
+   ],
+   "rows": [
+    [
+     "Total Calories",
+     "83.5 Kcal",
+     "Less than 5%"
+    ],
+    [
+     "Total Fat",
+     "1.5 gm",
+     "-"
+    ],
+    [
+     "Medium Chain Triglycerides",
+     "0.5 gm",
+     "5% †"
+    ],
+    [
+     "Total Carbohydrates",
+     "7.5 gm",
+     "Less than 5%"
+    ],
+    [
+     "Dietary Fiber",
+     "1 gm",
+     "5%"
+    ],
+    [
+     "Total Protein",
+     "10 gm",
+     "17%"
+    ],
+    [
+     "Vitamin A (Retinol Acetate)",
+     "600 mcg",
+     "100%"
+    ],
+    [
+     "Vitamin E (Mixed Tocopherols)",
+     "10 mg",
+     "100%"
+    ],
+    [
+     "Vitamin C (L-Ascorbic Acid)",
+     "40 mg",
+     "100%"
+    ],
+    [
+     "Glutamine Peptides",
+     "1000 mg",
+     "†"
+    ],
+    [
+     "Beta Carotene",
+     "4800 mcg",
+     "100%"
+    ],
+    [
+     "Coenzyme Q10",
+     "10 mg",
+     "†"
+    ],
+    [
+     "Collagen Peptides",
+     "500 mg",
+     "†"
+    ],
+    [
+     "L-Glutamine",
+     "1000 mg",
+     "†"
+    ],
+    [
+     "BCAA (Leucine : Isoleucine : Valine = 2:1:1)",
+     "1000 mg",
+     "†"
+    ],
+    [
+     "Probiotic Blend (L. acidophilus, L. casei, L. fermentum & Bifidobacterium bifidum)",
+     "10 Billion CFU",
+     "†"
+    ]
+   ],
+   "note": "* % RDA as stated in the source deck.  † RDA not established / as stated in the source deck."
+  },
+  {
+   "type": "table",
+   "style": "faq",
+   "title": "Frequently asked questions",
+   "subtitle": "Product details at a glance",
+   "columns": [
+    "Question",
+    "Answer / product details"
+   ],
+   "rows": [
+    [
+     "What is Healogen and what is it used for?",
+     "An enhanced wound healing supplement (200 g powder, French Vanilla Delight flavour) supporting tissue rebuilding, tissue regeneration and faster recovery."
+    ],
+    [
+     "How do its ingredients support wound healing and recovery?",
+     "Contains natural antioxidants (beta-carotene, coenzyme Q10, mixed tocopherols) to help prevent surgical wound infections and speed up recovery, alongside peptides, amino acids and vitamins."
+    ],
+    [
+     "Is Healogen suitable for diabetic patients?",
+     "Features a probiotic blend (L. acidophilus, L. casei, L. fermentum & Bifidobacterium bifidum, 10 Billion CFU per 20 g serving) noted as clinically proven to enhance wound healing in diabetic patients."
+    ],
+    [
+     "Can Healogen be used for enteral tube feeding?",
+     "Yes. It has an osmolarity of 280 to 300 mOsmol/litre, making it suitable for enteral tube feeding."
+    ],
+    [
+     "How is one serving prepared, and how many servings are in a pack?",
+     "Mix 1 scoop (20 g) with 150 ml water; each 200 g pack contains 10 servings."
+    ],
+    [
+     "How should Healogen be stored?",
+     "Store at ambient conditions in a clean and dry place, away from direct sunlight and out of reach of children."
+    ],
+    [
+     "What precautions should be kept in mind before use?",
+     "Consult a physician before use if pregnant, lactating, or taking any other medication."
+    ]
+   ]
+  },
+  {
+   "type": "rows",
+   "title": "Quality & safety standards",
+   "rows": [
+    {
+     "heading": "Global manufacturing standards",
+     "text": "Manufactured in a state-of-the-art WHO-GMP certified facility in Hyderabad, ensuring global quality guidelines."
+    },
+    {
+     "heading": "Certifications & compliance",
+     "text": "FSSAI Approved | ISO 9001:2015 Certified | U.S. FDA Registration No.: 19866790808 | Made in India."
+    },
+    {
+     "heading": "Safe for long-term use",
+     "text": "Made with high-quality natural ingredients for a superior safety profile, completely safe for extended use."
+    }
+   ]
+  }
+ ]
+}
