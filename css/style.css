@@ -1362,7 +1362,11 @@ main section > .container > h2::before {
   .feature-card:hover { transform: none; }
 }
 
-.footer-social a img,
-.dv-footer__social a img { width: 20px; height: 20px; object-fit: contain; display: block; }
-.dv-footer__social { display: flex; gap: 12px; margin: 16px 0 0; }
-.dv-footer__social a { width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(128,128,128,.35); display: inline-flex; align-items: center; justify-content: center; }
+/* Footer social icons — specificity beats .footer-brand img / .dv-site .dv-footer__brand img */
+.footer-social,
+.dv-footer__social { display: flex; align-items: center; gap: 12px; margin: 16px 0 0; }
+.footer-social a,
+.dv-footer__social a { width: 36px; height: 36px; flex: 0 0 36px; padding: 0; border-radius: 50%; border: 1px solid rgba(128,128,128,.35); display: inline-flex; align-items: center; justify-content: center; overflow: hidden; }
+.footer-brand .footer-social a img,
+.dv-site .dv-footer__brand .dv-footer__social a img,
+.dv-footer__brand .dv-footer__social a img { width: 20px; height: 20px; max-width: 20px; aspect-ratio: 1 / 1; margin: 0; object-fit: contain; display: block; }
