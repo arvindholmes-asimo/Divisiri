@@ -11,7 +11,7 @@ const DIVISIRI_NAV_LINKS = [
   { label: "Products", href: "products.html" },
   { label: "Institutional Sales", href: "institutional.html" },
   { label: "Private Label", href: "private-label.html" },
-  { label: "Media & Publication", href: "journal.html" },
+  { label: "Media & Publications", href: "journal.html" },
   { label: "Contact", href: "contact.html" },
 ];
 
@@ -54,7 +54,7 @@ const DIVISIRI_FOOTER_GROUPS = [
     links: [
       { label: "About Us", href: "about.html" },
       { label: "Careers", href: "careers.html" },
-      { label: "Media & Publication", href: "journal.html" },
+      { label: "Media & Publications", href: "journal.html" },
     ],
   },
   {

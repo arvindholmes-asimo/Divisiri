@@ -15,7 +15,7 @@ backend, no frameworks.
 /private-label.html            Private label + enquiry form
 /co-branding.html              Co-branding
 /quality-safety.html           Quality & safety
-/journal.html                  Media & Publication article previews (draft)
+/journal.html                  Media & Publications article previews (draft)
 /faq.html                      FAQ accordion
 /careers.html                  Careers
 /contact.html                  Contact form
