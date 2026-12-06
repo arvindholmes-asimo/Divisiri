@@ -1495,3 +1495,8 @@ body.dv-site {
 @media (max-width: 520px) {
   .dv-site.page-products .product-category__grid { grid-template-columns: 1fr; }
 }
+
+/* Home product strip: pack shots are square, keep them uncropped */
+.dv-products--strip .dv-product__media {
+  aspect-ratio: 1 / 1;
+}
